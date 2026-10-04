@@ -38,7 +38,7 @@
               <a
                 href="#"
                 class="block px-4 py-2 hover:text-meshtastic-dark hover:bg-surface-secondary cursor-pointer transition-colors"
-                @click="setSelectedFirmware(eventMode.firmware)"
+                @click.prevent="setSelectedFirmware(eventMode.firmware)"
               >
                 {{ (eventMode.firmware.title || '').replace('Meshtastic Firmware ', '') }}
               </a>
@@ -92,7 +92,7 @@
               <a
                 href="#"
                 class="block px-4 py-2 hover:text-meshtastic-dark hover:bg-surface-secondary cursor-pointer transition-colors"
-                @click="setSelectedFirmware(store.$state.prFirmware)"
+                @click.prevent="setSelectedFirmware(store.$state.prFirmware)"
               >
                 {{ store.$state.prFirmware.title }}
                 <span class="block text-xs text-theme-muted truncate max-w-[18rem]">{{ store.$state.prFirmware.prBuild?.prTitle }}</span>
@@ -114,7 +114,7 @@
               <a
                 href="#"
                 class="block px-4 py-2 hover:text-meshtastic-dark hover:bg-surface-secondary cursor-pointer transition-colors"
-                @click="setSelectedFirmware(release)"
+                @click.prevent="setSelectedFirmware(release)"
               >
                 {{ release.title.replace('Meshtastic Firmware ', '').replace('Pre-release ', '') }}
               </a>
@@ -135,7 +135,7 @@
               <a
                 href="#"
                 class="block px-4 py-2 hover:text-meshtastic-dark hover:bg-surface-secondary cursor-pointer transition-colors"
-                @click="setSelectedFirmware(release)"
+                @click.prevent="setSelectedFirmware(release)"
               >
                 {{ release.title.replace('Meshtastic Firmware ', '') }}
               </a>
@@ -156,7 +156,7 @@
               <a
                 href="#"
                 class="block px-4 py-2 hover:text-meshtastic-dark hover:bg-surface-secondary cursor-pointer transition-colors"
-                @click="setSelectedFirmware(release)"
+                @click.prevent="setSelectedFirmware(release)"
               >
                 {{ release.title.replace('Meshtastic Firmware ', '') }}
               </a>
