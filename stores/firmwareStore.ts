@@ -265,7 +265,7 @@ export const useFirmwareStore = defineStore('firmware', {
         return
       }
 
-      fetch(getFirmwareRootUrl(`releases.json?ts=${currentHourTimestamp()}`))
+      fetch(getFirmwareRootUrl(`builds/releases.json?ts=${currentHourTimestamp()}`))
       .then(async (response) => {
         if (!response.ok) {
           throw new Error(`HTTP error! status: ${response.status}`)
