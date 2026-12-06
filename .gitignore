@@ -99,3 +99,6 @@ build.sh
 .vscode/settings.json
 publish.sh
 run.sh
+
+# Claude Code worktrees
+.claude/worktrees/
